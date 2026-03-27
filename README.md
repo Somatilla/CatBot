@@ -9,3 +9,8 @@ First, you have to download the repo and then install the reguirements like this
   then you have to open a terminal in the repo's folder and type one of these commands:<br>
   Windows: pip install -r Requirements<br>
   Linux/Mac: pip3 install -r Requirements</p>
+  <h2>The images used in the bot are from another hackclubbers site:</h2>
+  <p>
+    https://kitty-meme-steel.vercel.app/
+  </p>
+  
