@@ -1,58 +1,86 @@
 {
     "cat1": {
         "name": "gojo-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme.jpg",
+        "image": "img",
         "likes": 2,
         "dislikes": 0,
         "description": "This cat looks like gojo himsef"
     },
     "cat2": {
         "name": "Wink-Cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme2.jpg",
+        "image": "img",
         "likes": 2,
         "dislikes": 0,
         "description": "Wink \ud83d\ude09"
     },
     "cat3": {
         "name": "Beluga-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme3.jpg",
-        "likes": 0,
-        "dislikes": 0,
+        "image": "img",
+        "likes": 2,
+        "dislikes": 1,
         "description": "This cat is beluga he was a great youtuber"
     },
     "cat4": {
         "name": "Emo-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme4.jpg",
+        "image": "img",
         "likes": 2,
         "dislikes": 0,
         "description": "He looks emo."
     },
     "cat5": {
         "name": "Like-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme5.jpg",
-        "likes": 0,
-        "dislikes": 0,
+        "image": "img",
+        "likes": 2,
+        "dislikes": 1,
         "description": "Pls like this \ud83d\ude2d"
     },
     "cat6": {
         "name": "Fat-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme6.jpg",
+        "image": "img",
         "likes": 2,
         "dislikes": 0,
         "description": "Caseoh 2.0"
     },
     "cat7": {
         "name": "Happy-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme7.jpg",
+        "image": "img",
         "likes": 0,
         "dislikes": 0,
         "description": "Im just happy to be here!"
     },
     "cat8": {
         "name": "Mangekyo-cat",
-        "image": "d:\\Atilla\\py\\CatBot\\bot\\images\\kitty-meme8.jpg",
+        "image": "img",
         "likes": 0,
         "dislikes": 0,
         "description": "MANGEKYO SHARINGAN!!!"
+    },
+    "cat9": {
+        "name": "Cap-cat",
+        "image": "img",
+        "likes": 0,
+        "dislikes": 0,
+        "description": "I wear a cool cap"
+    },
+    "cat10": {
+        "name": "Confused-cat",
+        "image": "img",
+        "likes": 0,
+        "dislikes": 0,
+        "description": "Where am i? What am i? Why am i having an existencial crisis??"
+    },
+    "cat11": {
+        "name": "Gangster-cat",
+        "image": "img",
+        "likes": 0,
+        "dislikes": 0,
+        "description": "Like or else..."
+    },
+    "cat12": {
+        "name": "Bleeh!",
+        "image": "img",
+        "likes": 0,
+        "dislikes": 0,
+        "description": "BLEEEEEH"
     }
 }

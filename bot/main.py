@@ -29,12 +29,15 @@ cats["cat5"]["image"] = os.path.join(script_dir, "images", "kitty-meme5.jpg")
 cats["cat6"]["image"] = os.path.join(script_dir, "images", "kitty-meme6.jpg")
 cats["cat7"]["image"] = os.path.join(script_dir, "images", "kitty-meme7.jpg")
 cats["cat8"]["image"] = os.path.join(script_dir, "images", "kitty-meme8.jpg")
-
+cats["cat9"]["image"] = os.path.join(script_dir, "images", "kitty-meme9.jpg")
+cats["cat10"]["image"] = os.path.join(script_dir, "images", "kitty-meme10.jpg")
+cats["cat11"]["image"] = os.path.join(script_dir, "images", "kitty-meme11.jpg")
+cats["cat12"]["image"] = os.path.join(script_dir, "images", "kitty-meme12.jpg")
 
 print("loaded cats and switched images") 
 
 def get_main_cat():
-    key = f"cat{randint(1, 8)}"
+    key = f"cat{randint(1, 12)}"
     return key, cats[key]
 
 
