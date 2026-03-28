@@ -1,5 +1,6 @@
 import discord
 from discord.ext import commands
+from discord import app_commands
 import logging
 from dotenv import load_dotenv
 import os
@@ -12,8 +13,8 @@ token = os.getenv("DISCORD_TOKEN")
 
 handler = logging.FileHandler(filename="Discord.log", encoding="utf-8", mode="w")
 intents = discord.Intents.default()
-intents.message_content = True
-intents.members = True
+# intents.message_content = True
+# intents.members = True
 
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -57,7 +58,12 @@ Bot = commands.Bot(command_prefix="/", intents=intents)
 
 @Bot.event
 async def on_ready():
-    print(f"We are ready to go in, {Bot.user.name}")
+    try:
+        synced = await Bot.tree.sync()
+        print(f"We are ready to go in, {Bot.user.name}")
+        print(f"Synced {len(synced)} slash commands")
+    except Exception as e:
+        print(f"Failed to sync commands: {e}")
 
 
 @Bot.event
@@ -72,8 +78,8 @@ async def on_message(message):
         await message.channel.send("I like kitten")
     await Bot.process_commands(message)
 
-@Bot.command()
-async def cat(ctx, *, command="cat"):
+@Bot.tree.command(name="cat", description="Get a random cat meme!")
+async def cat(interaction: discord.Interaction):
     global maincat
     cat_key, maincat = get_main_cat()
 
@@ -87,13 +93,14 @@ async def cat(ctx, *, command="cat"):
     embed.add_field(name="dislikes", value=str(maincat["dislikes"]), inline=True)
     embed.set_image(url=f"attachment://{filename}")
 
-    cat_msg = await ctx.send(file=file, embed=embed)
-    await cat_msg.add_reaction("👍")
-    await cat_msg.add_reaction("👎")
+    await interaction.response.send_message(file=file, embed=embed)
+    
+    # Get the message to add reactions
+    msg = await interaction.original_response()
+    await msg.add_reaction("👍")
+    await msg.add_reaction("👎")
 
-    cat_messages[cat_msg.id] = cat_key
-
-    await ctx.reply(f"Work in progress By Atilla222 {ctx.author.mention}")
+    cat_messages[msg.id] = cat_key
 
 async def _refresh_cat_embed(message):
     if message.id not in cat_messages:
