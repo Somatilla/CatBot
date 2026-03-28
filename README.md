@@ -2,6 +2,9 @@
 <h2>Invite:</h2>
 <p>If you want the bot you can invite it to your discord server with this link: <br>
 https://discord.com/oauth2/authorize?client_id=1486085614934954185
+  So the invite doesnt work but you can join my server: <br>
+  https://discord.gg/66mctG2k
+                                                      
 </p>
 <h2>Using the open sourced code:</h2>
 <p>So you want my code huh? <br>
